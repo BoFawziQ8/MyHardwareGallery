@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- The shelf's pieces are real geometry turned by the graphics card. WPF's 3D part is the
+         one renderer Windows already carries, so nothing is downloaded to draw a rotation. -->
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MyHardwareGallery</AssemblyName>
+    <RootNamespace>ControllerBattery</RootNamespace>
+    <Product>My Hardware Gallery</Product>
+    <AssemblyTitle>My Hardware Gallery</AssemblyTitle>
+    <Description>Battery levels for gamepads and connected devices, in the system tray.</Description>
+    <Company>BoFawzi</Company>
+    <Version>1.0.0</Version>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Logos.png" />
+    <!-- The notification card's "app icon" answer: the compiled Win32 icon exposes only 32 px,
+         which is soft on a 300% monitor, so the file ships as a resource too. -->
+    <EmbeddedResource Include="app.ico" />
+  </ItemGroup>
+
+</Project>
